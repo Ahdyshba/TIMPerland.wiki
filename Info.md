@@ -28,10 +28,12 @@
 ## Документация
 _(ссылка на облако)_
 ### Диаграмма классов для сервера
+![alt text](https://github.com/ctrannik787/PD/blob/main/Server_class.png?raw=true)
 _([ссылка на облако](https://disk.yandex.ru/i/cnl5jm5MCvKcpw))_
 ### Диаграмма классов для клиента
 _(ссылка на облако)_
 ### Диаграмма прецедентов использования(UseCase)
+![alt text](https://github.com/ctrannik787/PD/blob/main/Use_case.png?raw=true)
 _([ссылка на облако](https://disk.yandex.ru/i/ej1Mz6gZ6WhAlw))_
 ### Docker
 _(ссылка на облако)_
