@@ -30,7 +30,7 @@
 ![alt text](https://github.com/ctrannik787/PD/blob/main/Server.png?raw=true)
 ### Диаграмма классов для клиента
 ![alt text](https://github.com/ctrannik787/PD/blob/main/Client.png?raw=true)
-### Диаграмма прецедентов использования(UseCase)
+### Диаграмма прецедентов(UseCase)
 ![alt text](https://github.com/ctrannik787/PD/blob/main/use_case.png?raw=true)
 
 ### Docker
