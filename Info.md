@@ -38,7 +38,7 @@ _(Ссылка)_
 ### Doxigen
 _[Ссылка](https://ctrannik787.github.io/TMP_doxigen/)_
 ### Стратегия тестирования *.xls Тест-план + чек-лист из файла
-_(Ссылка)_
+_[Ссылка](https://docs.google.com/spreadsheets/d/1Evj0FYoge2Vv_mijryVVDh_SVbwpmyDysSIRv3WxeOo/edit?gid=1561441432#gid=1561441432)_
 ## Структура репозитория
 _(Структура)_
 ## Тестирование
