@@ -37,12 +37,11 @@
 _[Ссылка](https://drive.google.com/drive/folders/18OTa5i1v9Xb_WBUqp00RFOiQe0POaDXY?usp=drive_link)_
 ### Doxigen
 _[Ссылка](https://ctrannik787.github.io/TMP_doxigen/)_
-### Стратегия тестирования *.xls Тест-план + чек-лист из файла
-_[Ссылка](https://docs.google.com/spreadsheets/d/1Evj0FYoge2Vv_mijryVVDh_SVbwpmyDysSIRv3WxeOo/edit?gid=1561441432#gid=1561441432)_
 ## Структура репозитория
 _(Структура)_
 ## Тестирование
-_(Тесты)_
+### Стратегия тестирования *.xls Тест-план + чек-лист из файла
+_[Ссылка](https://docs.google.com/spreadsheets/d/1Evj0FYoge2Vv_mijryVVDh_SVbwpmyDysSIRv3WxeOo/edit?gid=1561441432#gid=1561441432)_
 ## Ход работы
 ### 14.02.2025 - 20.02.2025
 * Создание репозитория и вики-страницы
