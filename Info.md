@@ -38,7 +38,10 @@ _[Ссылка](https://drive.google.com/drive/folders/18OTa5i1v9Xb_WBUqp00RFOiQ
 ### Doxigen
 _[Ссылка](https://ctrannik787.github.io/TMP_doxigen/)_
 ## Структура репозитория
-_(Структура)_
+![alt text](https://github.com/Ahdyshba/TIMPerland/raw/documents/struct.drawio.png)
+* Ветка ```documents``` хранит в себе диаграммы и прочую документацию.
+* Ветка ```main``` хранит в себе актуальную рабочую версию проекта.
+* Ветка ```develop``` является главной рабочей веткой проекта.
 ## Тестирование
 ### Стратегия тестирования *.xls Тест-план + чек-лист из файла
 _[Ссылка](https://docs.google.com/spreadsheets/d/1Evj0FYoge2Vv_mijryVVDh_SVbwpmyDysSIRv3WxeOo/edit?gid=1561441432#gid=1561441432)_
